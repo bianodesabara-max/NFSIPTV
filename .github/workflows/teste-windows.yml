@@ -81,6 +81,10 @@ jobs:
           Foto "3-canal-mp4"
           $wsh.SendKeys("{UP}"); Start-Sleep 8
           Foto "3b-seta"
+          Add-Type -MemberDefinition '[DllImport("user32.dll")] public static extern void mouse_event(int f, int x, int y, int d, int e);' -Name M -Namespace W
+          [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point(977, 371); Start-Sleep 1
+          [W.M]::mouse_event(2,0,0,0,0); [W.M]::mouse_event(4,0,0,0,0); Start-Sleep 8
+          Foto "3c-botao"
           $wsh.SendKeys("z"); Start-Sleep 2
           Foto "4-esticar"
           $wsh.SendKeys("{ESC}"); Start-Sleep 4

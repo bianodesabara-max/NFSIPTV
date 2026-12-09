@@ -261,6 +261,7 @@ class SessaoPlayer(val fila: List<Item>, inicio: Int) {
     fun tentarDeNovo() { tentativas = 0; tocar() }
 
     fun trocar(delta: Int) {
+        if (Nav.depurar) System.err.println("trocar $delta (fila ${fila.size}, indice $indice)")
         if (fila.size <= 1) return
         indice = (indice + delta).mod(fila.size)
         tentativas = 0
@@ -358,6 +359,7 @@ object ControlesTeclado {
 
     fun tratar(e: KeyEvent): Boolean {
         val s = sessao ?: return false
+        if (System.getProperty("nfs.debug") != null || Nav.depurar) System.err.println("tecla ${e.key} tipo=${e.type} awt=${(e.nativeKeyEvent as? java.awt.event.KeyEvent)?.keyCode}")
         if (e.type != KeyEventType.KeyDown) return false
         s.mostrarControles()
         // Setas também pelo código do Windows (algumas fontes de teclado mandam VK_KP_UP etc.)

@@ -57,6 +57,7 @@ object Nav {
     lateinit var janela: WindowState
     /** Lista M3U usada no teste automático (--teste arquivo.m3u). */
     var teste: Boolean = false
+    var depurar: Boolean = false
 
     fun abrir(r: Rota) { pilha.add(r) }
     fun voltar() { if (pilha.size > 1) pilha.removeAt(pilha.lastIndex) }
@@ -81,6 +82,7 @@ fun main(args: Array<String>) {
         val lista = existente ?: Lista(Dados.novoId(), "Lista de teste", TipoLista.M3U_ARQUIVO, arquivo = f.absolutePath).also { Dados.salvarLista(it) }
         Dados.marcarUltima(lista)
         Nav.teste = true
+        Nav.depurar = true
     }
     Dados.ultimaLista()?.let { Nav.pilha.add(Rota.Navegar(it)) }
 

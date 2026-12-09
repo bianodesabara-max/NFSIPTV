@@ -2,6 +2,9 @@ name: Gerar APK
 
 on:
   push:
+    paths-ignore:
+      - 'windows/**'
+      - '.github/workflows/gerar-windows.yml'
   workflow_dispatch:
 
 jobs:

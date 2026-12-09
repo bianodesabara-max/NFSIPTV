@@ -361,7 +361,7 @@ object ControlesTeclado {
         if (e.type != KeyEventType.KeyDown) return false
         s.mostrarControles()
         // Setas também pelo código do Windows (algumas fontes de teclado mandam VK_KP_UP etc.)
-        val awt = e.awtEventOrNull?.keyCode
+        val awt = (e.nativeKeyEvent as? java.awt.event.KeyEvent)?.keyCode
         when (awt) {
             java.awt.event.KeyEvent.VK_KP_UP -> { if (s.aoVivo) s.trocar(1) else s.mudarVolume(s.volume + 10); return true }
             java.awt.event.KeyEvent.VK_KP_DOWN -> { if (s.aoVivo) s.trocar(-1) else s.mudarVolume(s.volume - 10); return true }

@@ -360,6 +360,14 @@ object ControlesTeclado {
         val s = sessao ?: return false
         if (e.type != KeyEventType.KeyDown) return false
         s.mostrarControles()
+        // Setas também pelo código do Windows (algumas fontes de teclado mandam VK_KP_UP etc.)
+        val awt = e.awtEventOrNull?.keyCode
+        when (awt) {
+            java.awt.event.KeyEvent.VK_KP_UP -> { if (s.aoVivo) s.trocar(1) else s.mudarVolume(s.volume + 10); return true }
+            java.awt.event.KeyEvent.VK_KP_DOWN -> { if (s.aoVivo) s.trocar(-1) else s.mudarVolume(s.volume - 10); return true }
+            java.awt.event.KeyEvent.VK_KP_RIGHT -> { s.pular(10_000); return true }
+            java.awt.event.KeyEvent.VK_KP_LEFT -> { s.pular(-10_000); return true }
+        }
         when (e.key) {
             Key.Escape, Key.Backspace -> { if (Nav.telaCheia) Nav.telaCheia = false else Nav.voltar() }
             Key.Spacebar, Key.K -> s.alternarPausa()

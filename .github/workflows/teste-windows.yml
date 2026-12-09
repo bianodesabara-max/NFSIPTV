@@ -77,8 +77,10 @@ jobs:
           [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point(720, 420)
           Start-Sleep 1
           Foto "2-controles"
-          $wsh.SendKeys("{UP}"); Start-Sleep 12
+          $wsh.SendKeys("{PGUP}"); Start-Sleep 12
           Foto "3-canal-mp4"
+          $wsh.SendKeys("{UP}"); Start-Sleep 8
+          Foto "3b-seta"
           $wsh.SendKeys("z"); Start-Sleep 2
           Foto "4-esticar"
           $wsh.SendKeys("{ESC}"); Start-Sleep 4

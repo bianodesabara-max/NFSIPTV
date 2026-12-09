@@ -227,6 +227,7 @@ class SessaoPlayer(val fila: List<Item>, inicio: Int) {
         val p = mp ?: return
         geracao++
         erro = null
+        tocando = false
         carregando = true
         tempo = 0
         duracao = 0
@@ -253,6 +254,7 @@ class SessaoPlayer(val fila: List<Item>, inicio: Int) {
         }
         aviso = null
         carregando = false
+        tocando = false
         erro = (motivo?.let { "$it " } ?: "") +
             if (aoVivo) "Não foi possível reproduzir este canal. Ele pode estar fora do ar, ou sua assinatura atingiu o limite de telas."
             else "Não foi possível reproduzir este conteúdo. Confira sua internet ou tente mais tarde."

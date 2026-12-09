@@ -85,10 +85,10 @@ object Motor {
                 NativeLibrary.addSearchPath("libvlc", it.absolutePath)
                 NativeLibrary.addSearchPath("libvlccore", it.absolutePath)
             }
-            MediaPlayerFactory(
-                "--no-video-title-show", "--no-snapshot-preview", "--quiet",
-                "--network-caching=2000", "--http-reconnect",
-            ).also { fabrica = it }
+            val args = mutableListOf("--no-video-title-show", "--no-snapshot-preview", "--network-caching=2000", "--http-reconnect")
+            if (Nav.depurar) args += listOf("--file-logging", "--logfile=" + File(Dados.pastaDados, "vlc.log").absolutePath, "--log-verbose=1", "-vv")
+            else args += "--quiet"
+            MediaPlayerFactory(*args.toTypedArray()).also { fabrica = it }
         } catch (e: Throwable) {
             erro = "Não foi possível iniciar o motor de vídeo (${e.javaClass.simpleName}: ${e.message})."
             null

@@ -91,6 +91,7 @@ jobs:
           Foto "5-lista"
           Write-Host "Ainda rodando: $(-not $p.HasExited)"
           Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          Copy-Item "$env:APPDATA/NFS IPTV/vlc.log" capturas/ -ErrorAction SilentlyContinue
           exit 0
       - name: Publicar capturas
         if: always()

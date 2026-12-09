@@ -87,7 +87,7 @@ object Motor {
             }
             MediaPlayerFactory(
                 "--no-video-title-show", "--no-snapshot-preview", "--quiet",
-                "--network-caching=2000", "--http-reconnect", "--avcodec-hw=any",
+                "--network-caching=2000", "--http-reconnect",
             ).also { fabrica = it }
         } catch (e: Throwable) {
             erro = "Não foi possível iniciar o motor de vídeo (${e.javaClass.simpleName}: ${e.message})."

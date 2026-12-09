@@ -51,6 +51,7 @@ jobs:
           timeout 20 import -window root capturas/3-esticar.png
           xdotool key Escape; sleep 3
           timeout 20 import -window root capturas/4-lista.png
+          cp hs_err*.log capturas/ 2>/dev/null || true
           tail -50 capturas/saida.txt || true
       - name: Publicar capturas
         if: always()

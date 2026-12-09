@@ -362,28 +362,21 @@ object ControlesTeclado {
         if (System.getProperty("nfs.debug") != null || Nav.depurar) System.err.println("tecla ${e.key} tipo=${e.type} awt=${(e.nativeKeyEvent as? java.awt.event.KeyEvent)?.keyCode}")
         if (e.type != KeyEventType.KeyDown) return false
         s.mostrarControles()
-        // Setas também pelo código do Windows (algumas fontes de teclado mandam VK_KP_UP etc.)
-        val awt = (e.nativeKeyEvent as? java.awt.event.KeyEvent)?.keyCode
-        when (awt) {
-            java.awt.event.KeyEvent.VK_KP_UP -> { if (s.aoVivo) s.trocar(1) else s.mudarVolume(s.volume + 10); return true }
-            java.awt.event.KeyEvent.VK_KP_DOWN -> { if (s.aoVivo) s.trocar(-1) else s.mudarVolume(s.volume - 10); return true }
-            java.awt.event.KeyEvent.VK_KP_RIGHT -> { s.pular(10_000); return true }
-            java.awt.event.KeyEvent.VK_KP_LEFT -> { s.pular(-10_000); return true }
-        }
-        when (e.key) {
-            Key.Escape, Key.Backspace -> { if (Nav.telaCheia) Nav.telaCheia = false else Nav.voltar() }
-            Key.Spacebar, Key.K -> s.alternarPausa()
-            Key.F, Key.F11, Key.Enter -> Nav.telaCheia = !Nav.telaCheia
-            Key.DirectionUp -> if (s.aoVivo) s.trocar(1) else s.mudarVolume(s.volume + 10)
-            Key.DirectionDown -> if (s.aoVivo) s.trocar(-1) else s.mudarVolume(s.volume - 10)
-            Key.PageUp -> s.trocar(1)
-            Key.PageDown -> s.trocar(-1)
-            Key.DirectionRight -> s.pular(10_000)
-            Key.DirectionLeft -> s.pular(-10_000)
-            Key.M -> s.alternarMudo()
-            Key.Z -> s.trocarModo()
-            Key.Plus, Key.NumPadAdd, Key.Equals -> s.mudarVolume(s.volume + 10)
-            Key.Minus, Key.NumPadSubtract -> s.mudarVolume(s.volume - 10)
+        // Compara pelo código da tecla (vale para as setas normais e as do teclado numérico)
+        when (e.key.nativeKeyCode) {
+            java.awt.event.KeyEvent.VK_ESCAPE, java.awt.event.KeyEvent.VK_BACK_SPACE -> { if (Nav.telaCheia) Nav.telaCheia = false else Nav.voltar() }
+            java.awt.event.KeyEvent.VK_SPACE, java.awt.event.KeyEvent.VK_K -> s.alternarPausa()
+            java.awt.event.KeyEvent.VK_F, java.awt.event.KeyEvent.VK_F11, java.awt.event.KeyEvent.VK_ENTER -> Nav.telaCheia = !Nav.telaCheia
+            java.awt.event.KeyEvent.VK_UP, java.awt.event.KeyEvent.VK_KP_UP -> if (s.aoVivo) s.trocar(1) else s.mudarVolume(s.volume + 10)
+            java.awt.event.KeyEvent.VK_DOWN, java.awt.event.KeyEvent.VK_KP_DOWN -> if (s.aoVivo) s.trocar(-1) else s.mudarVolume(s.volume - 10)
+            java.awt.event.KeyEvent.VK_PAGE_UP -> s.trocar(1)
+            java.awt.event.KeyEvent.VK_PAGE_DOWN -> s.trocar(-1)
+            java.awt.event.KeyEvent.VK_RIGHT, java.awt.event.KeyEvent.VK_KP_RIGHT -> s.pular(10_000)
+            java.awt.event.KeyEvent.VK_LEFT, java.awt.event.KeyEvent.VK_KP_LEFT -> s.pular(-10_000)
+            java.awt.event.KeyEvent.VK_M -> s.alternarMudo()
+            java.awt.event.KeyEvent.VK_Z -> s.trocarModo()
+            java.awt.event.KeyEvent.VK_PLUS, java.awt.event.KeyEvent.VK_ADD, java.awt.event.KeyEvent.VK_EQUALS -> s.mudarVolume(s.volume + 10)
+            java.awt.event.KeyEvent.VK_MINUS, java.awt.event.KeyEvent.VK_SUBTRACT -> s.mudarVolume(s.volume - 10)
             else -> return false
         }
         return true

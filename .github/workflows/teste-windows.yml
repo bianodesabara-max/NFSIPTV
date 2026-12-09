@@ -1,0 +1,61 @@
+name: Teste do NFS IPTV Windows (temporário)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '8.11.1'
+      - name: Instalar VLC e tela virtual
+        run: |
+          sudo rm -f /var/lib/man-db/auto-update
+          sudo DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a timeout 300 apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a timeout 600 apt-get install -y -qq vlc-bin vlc-plugin-base libvlc-dev xvfb xdotool imagemagick > /dev/null
+      - name: Compilar
+        run: gradle -p windows createDistributable --no-daemon -q
+      - name: Rodar e capturar
+        run: |
+          mkdir -p capturas
+          cat > teste.m3u <<'M3U'
+          #EXTM3U
+          #EXTINF:-1 tvg-logo="" group-title="Teste",Canal de teste HLS
+          https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+          #EXTINF:-1 group-title="Teste",Big Buck Bunny
+          https://test-streams.mux.dev/test_001/stream.m3u8
+          #EXTINF:-1 group-title="Filmes",Filme MP4
+          https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
+          M3U
+          Xvfb :99 -screen 0 1600x1000x24 & sleep 3
+          export DISPLAY=:99
+          APP=$(find windows/build/compose/binaries/main/app -maxdepth 3 -type f -path "*/bin/*" | head -1)
+          echo "App: $APP"
+          "$APP" --teste "$PWD/teste.m3u" > capturas/saida.txt 2>&1 &
+          sleep 25
+          timeout 20 import -window root capturas/1-player.png
+          xdotool mousemove 800 500; sleep 1
+          timeout 20 import -window root capturas/2-controles.png
+          xdotool key z; sleep 2
+          timeout 20 import -window root capturas/3-esticar.png
+          xdotool key Escape; sleep 3
+          timeout 20 import -window root capturas/4-lista.png
+          tail -50 capturas/saida.txt || true
+      - name: Publicar capturas
+        if: always()
+        run: |
+          cd capturas
+          git init -q && git checkout -q -b capturas
+          git add -A && git -c user.name=ci -c user.email=ci@ci commit -qm capturas
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" capturas

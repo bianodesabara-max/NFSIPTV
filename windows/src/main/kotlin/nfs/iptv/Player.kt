@@ -40,7 +40,6 @@ import org.jetbrains.skia.Bitmap
 import org.jetbrains.skia.ColorAlphaType
 import org.jetbrains.skia.ColorType
 import org.jetbrains.skia.ImageInfo
-import uk.co.caprica.vlcj.binding.support.runtime.RuntimeUtil
 import uk.co.caprica.vlcj.factory.MediaPlayerFactory
 import uk.co.caprica.vlcj.factory.discovery.provider.DiscoveryDirectoryProvider
 import uk.co.caprica.vlcj.player.base.MediaPlayer
@@ -83,8 +82,8 @@ object Motor {
         fabrica?.let { return it }
         return try {
             pastaVlc()?.let {
-                NativeLibrary.addSearchPath(RuntimeUtil.getLibVlcLibraryName(), it.absolutePath)
-                NativeLibrary.addSearchPath(RuntimeUtil.getLibVlcCoreLibraryName(), it.absolutePath)
+                NativeLibrary.addSearchPath("libvlc", it.absolutePath)
+                NativeLibrary.addSearchPath("libvlccore", it.absolutePath)
             }
             MediaPlayerFactory(
                 "--no-video-title-show", "--no-snapshot-preview", "--quiet",
@@ -204,7 +203,7 @@ class SessaoPlayer(val fila: List<Item>, inicio: Int) {
             override fun buffering(mediaPlayer: MediaPlayer, newCache: Float) = naTela { carregando = newCache < 100f }
             override fun timeChanged(mediaPlayer: MediaPlayer, newTime: Long) = naTela { tempo = newTime }
             override fun lengthChanged(mediaPlayer: MediaPlayer, newLength: Long) = naTela { duracao = newLength }
-            override fun elementaryStreamAdded(mediaPlayer: MediaPlayer, type: uk.co.caprica.vlcj.player.base.TrackType, id: Int) = naTela { lerFaixas() }
+            override fun elementaryStreamAdded(mediaPlayer: MediaPlayer, type: uk.co.caprica.vlcj.media.TrackType, id: Int) = naTela { lerFaixas() }
             override fun finished(mediaPlayer: MediaPlayer) {
                 val g = geracao
                 naTela {

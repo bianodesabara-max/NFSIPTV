@@ -27,6 +27,19 @@ android {
         }
     }
 
+    // Dois apps com o mesmo código: NFS IPTV e WF IPTV (cores, nome e ícone em src/nfs e src/wf)
+    flavorDimensions += "marca"
+    productFlavors {
+        create("nfs") {
+            dimension = "marca"
+            applicationId = "com.nfsiptv.app"
+        }
+        create("wf") {
+            dimension = "marca"
+            applicationId = "com.wfiptv.app"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false

@@ -359,7 +359,7 @@ class PlayerActivity : ComponentActivity() {
             erro?.let { mensagem ->
                 Column(
                     Modifier.align(Alignment.Center).padding(24.dp).widthIn(max = 520.dp)
-                        .background(Color(0xE6151B27), RoundedCornerShape(12.dp)).padding(24.dp),
+                        .background(Superficie.copy(alpha = 0.92f), RoundedCornerShape(12.dp)).padding(24.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
                     Icon(Icons.Filled.ErrorOutline, null, tint = Erro, modifier = Modifier.size(40.dp))

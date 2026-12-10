@@ -19,12 +19,18 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '8.11.1'
-      - name: Gerar APK
+      - name: Gerar APKs (NFS IPTV e WF IPTV)
         run: |
           gradle :app:assembleRelease --no-daemon --stacktrace
-          cp app/build/outputs/apk/release/app-release.apk NFS-IPTV.apk
+          cp app/build/outputs/apk/nfs/release/app-nfs-release.apk NFS-IPTV.apk
+          cp app/build/outputs/apk/wf/release/app-wf-release.apk WF-IPTV.apk
       - uses: actions/upload-artifact@v7
         with:
           name: NFS-IPTV-apk
           path: NFS-IPTV.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          name: WF-IPTV-apk
+          path: WF-IPTV.apk
           if-no-files-found: error

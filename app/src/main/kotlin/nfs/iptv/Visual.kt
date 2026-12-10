@@ -20,12 +20,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.SubcomposeAsyncImage
 
-val Fundo = Color(0xFF0B0F17)
-val Superficie = Color(0xFF151B27)
-val Superficie2 = Color(0xFF1F2737)
-val Destaque = Color(0xFF00B4FF)
-val TextoSuave = Color(0xFF9AA4B2)
-val Ouro = Color(0xFFFFC107)
+// As cores e o logotipo de cada app (NFS IPTV / WF IPTV) ficam em src/<app>/kotlin/nfs/iptv/Marca.kt
+val Fundo = Marca.fundo
+val Superficie = Marca.superficie
+val Superficie2 = Marca.superficie2
+val Destaque = Marca.destaque
+val TextoSuave = Marca.textoSuave
+val Ouro = Marca.ouro
 val Erro = Color(0xFFFF5C5C)
 
 @Composable
@@ -33,8 +34,8 @@ fun TemaNFS(conteudo: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = darkColorScheme(
             primary = Destaque,
-            onPrimary = Color.Black,
-            secondary = Destaque,
+            onPrimary = Marca.sobreDestaque,
+            secondary = Marca.foco,
             background = Fundo,
             onBackground = Color.White,
             surface = Superficie,
@@ -53,20 +54,7 @@ fun Modifier.focavel(forma: Shape = RoundedCornerShape(10.dp)): Modifier = compo
     var focado by remember { mutableStateOf(false) }
     this
         .onFocusChanged { focado = it.isFocused || it.hasFocus }
-        .then(if (focado) Modifier.border(2.dp, Destaque, forma) else Modifier)
-}
-
-@Composable
-fun Logo(tamanho: TextUnit = 22.sp) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            Modifier.background(Destaque, RoundedCornerShape(6.dp)).padding(horizontal = 8.dp, vertical = 2.dp)
-        ) {
-            Text("NFS", color = Color.Black, fontWeight = FontWeight.Black, fontSize = tamanho)
-        }
-        Spacer(Modifier.width(6.dp))
-        Text("IPTV", color = Color.White, fontWeight = FontWeight.Bold, fontSize = tamanho)
-    }
+        .then(if (focado) Modifier.border(2.dp, Marca.foco, forma) else Modifier)
 }
 
 /** Imagem da internet (logo do canal, capa do filme) com a inicial do nome enquanto carrega ou se falhar. */

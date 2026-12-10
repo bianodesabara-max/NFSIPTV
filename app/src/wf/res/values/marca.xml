@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WF IPTV</string>
+    <color name="fundo">#FF0A1129</color>
+    <color name="icone_fundo">#FF0A1330</color>
+</resources>

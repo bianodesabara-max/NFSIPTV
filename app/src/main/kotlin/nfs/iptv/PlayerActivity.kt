@@ -58,6 +58,31 @@ class PlayerActivity : ComponentActivity() {
     private var aviso by mutableStateOf<String?>(null)
     private var mostrarInfo by mutableStateOf(true)
     private var controlesVisiveis by mutableStateOf(false)
+
+    // Adiantar / voltar pelo controle remoto (filmes e episódios)
+    private var posicaoBusca by mutableLongStateOf(-1L)
+    private var duracaoBusca by mutableLongStateOf(0L)
+    private var buscaFrente by mutableStateOf(true)
+    private val esconderBusca = Runnable { posicaoBusca = -1L }
+    private val teclasTratadas = HashSet<Int>()
+
+    private fun pular(ms: Long) {
+        val dur = player.duration
+        if (dur <= 0 || !player.isCurrentMediaItemSeekable) {
+            aviso = "Este conteúdo não permite adiantar ou voltar."
+            handler.removeCallbacks(avisoModo)
+            handler.postDelayed({ if (aviso?.startsWith("Este conteúdo") == true) aviso = null }, 2_000)
+            return
+        }
+        val base = if (posicaoBusca >= 0) posicaoBusca else player.currentPosition
+        val alvo = (base + ms).coerceIn(0L, maxOf(0L, dur - 2_000))
+        player.seekTo(alvo)
+        posicaoBusca = alvo
+        duracaoBusca = dur
+        buscaFrente = ms > 0
+        handler.removeCallbacks(esconderBusca)
+        handler.postDelayed(esconderBusca, 2_500)
+    }
     private var modoTela by mutableIntStateOf(AspectRatioFrameLayout.RESIZE_MODE_ZOOM)
 
     private val modos = listOf(
@@ -113,6 +138,8 @@ class PlayerActivity : ComponentActivity() {
             .setReadTimeoutMs(30_000)
         player = ExoPlayer.Builder(this)
             .setMediaSourceFactory(DefaultMediaSourceFactory(http))
+            .setSeekBackIncrementMs(10_000)
+            .setSeekForwardIncrementMs(10_000)
             .build()
         player.addListener(object : Player.Listener {
             override fun onPlayerError(error: PlaybackException) = tratarErro(error)
@@ -231,8 +258,24 @@ class PlayerActivity : ComponentActivity() {
 
     /** Controle remoto: cima/baixo e CH+/CH- trocam de canal (ao vivo). */
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        // Solta da tecla que já foi tratada abaixo: não deixa o player abrir os controles por cima
+        if (event.action == KeyEvent.ACTION_UP && teclasTratadas.remove(event.keyCode)) return true
         if (event.action == KeyEvent.ACTION_DOWN && ::player.isInitialized) {
             val controlesAbertos = playerView?.isControllerFullyVisible == true
+            // Filmes e episódios: ← → voltam/adiantam (segurando a tecla vai mais rápido); ⏪ ⏩ do controle também
+            if (!aoVivo && erro == null) {
+                val passo = when {
+                    event.repeatCount >= 6 -> 60_000L
+                    event.repeatCount >= 2 -> 30_000L
+                    else -> 10_000L
+                }
+                when (event.keyCode) {
+                    KeyEvent.KEYCODE_MEDIA_FAST_FORWARD -> { pular(30_000); teclasTratadas += event.keyCode; return true }
+                    KeyEvent.KEYCODE_MEDIA_REWIND -> { pular(-30_000); teclasTratadas += event.keyCode; return true }
+                    KeyEvent.KEYCODE_DPAD_RIGHT -> if (!controlesAbertos) { pular(passo); teclasTratadas += event.keyCode; return true }
+                    KeyEvent.KEYCODE_DPAD_LEFT -> if (!controlesAbertos) { pular(-passo); teclasTratadas += event.keyCode; return true }
+                }
+            }
             when (event.keyCode) {
                 KeyEvent.KEYCODE_CHANNEL_UP -> { trocar(1); return true }
                 KeyEvent.KEYCODE_CHANNEL_DOWN -> { trocar(-1); return true }
@@ -348,6 +391,28 @@ class PlayerActivity : ComponentActivity() {
                 ) { Icon(Icons.Filled.SkipNext, "Próximo canal", tint = Color.White) }
             }
 
+            if (posicaoBusca >= 0 && duracaoBusca > 0) {
+                Column(
+                    Modifier.align(Alignment.BottomCenter).fillMaxWidth()
+                        .background(Brush.verticalGradient(listOf(Color.Transparent, Color(0xCC000000))))
+                        .padding(horizontal = 32.dp, vertical = 24.dp),
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(if (buscaFrente) Icons.Filled.FastForward else Icons.Filled.FastRewind, null, tint = Destaque, modifier = Modifier.size(28.dp))
+                        Spacer(Modifier.width(10.dp))
+                        Text("${horaTexto(posicaoBusca)} / ${horaTexto(duracaoBusca)}", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+                    }
+                    Spacer(Modifier.height(10.dp))
+                    LinearProgressIndicator(
+                        progress = { (posicaoBusca.toFloat() / duracaoBusca).coerceIn(0f, 1f) },
+                        color = Destaque, trackColor = Color(0x55FFFFFF),
+                        modifier = Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(3.dp)),
+                    )
+                    Spacer(Modifier.height(6.dp))
+                    Text("◀ ▶ voltar / adiantar · segure para ir mais rápido", color = TextoSuave, fontSize = 12.sp)
+                }
+            }
+
             aviso?.let {
                 Text(
                     it, color = Color.White,
@@ -381,4 +446,12 @@ class PlayerActivity : ComponentActivity() {
             }
         }
     }
+}
+
+private fun horaTexto(ms: Long): String {
+    val t = (ms / 1000).coerceAtLeast(0)
+    val h = t / 3600
+    val m = (t % 3600) / 60
+    val sg = t % 60
+    return if (h > 0) "%d:%02d:%02d".format(h, m, sg) else "%02d:%02d".format(m, sg)
 }

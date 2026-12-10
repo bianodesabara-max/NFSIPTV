@@ -25,6 +25,7 @@ import com.nfsiptv.app.R
 
 /** Cores do WF IPTV, tiradas do logotipo: azul-marinho no fundo, azul do "W" e laranja do "F". */
 object Marca {
+    const val nome = "WF IPTV"
     val fundo = Color(0xFF0A1129)
     val superficie = Color(0xFF121C3D)
     val superficie2 = Color(0xFF1B2A57)

@@ -35,9 +35,18 @@ jobs:
             adb exec-out screencap -p > capturas/1-inicio.png
             adb shell input keyevent KEYCODE_HOME; sleep 3
             adb exec-out screencap -p > capturas/2-home.png
+            adb shell input swipe 540 1800 540 400 300; sleep 3
+            adb exec-out screencap -p > capturas/2b-apps.png
             adb shell am start -n com.wfiptv.app/nfs.iptv.MainActivity; sleep 4
             adb shell input tap 540 1500; sleep 3
             adb exec-out screencap -p > capturas/3-dialogo.png
+            adb push t.m3u /sdcard/Download/t.m3u
+            adb shell input keyevent KEYCODE_BACK; sleep 1
+            adb shell pm clear com.wfiptv.app; sleep 1
+            adb shell am start -n com.wfiptv.app/nfs.iptv.MainActivity; sleep 4
+            adb shell input tap 540 1500; sleep 2
+            adb exec-out uiautomator dump /dev/tty | head -c 4000 || true
+            adb shell uiautomator dump /sdcard/u.xml; adb pull /sdcard/u.xml capturas/u.xml
       - name: Publicar
         if: always()
         run: |

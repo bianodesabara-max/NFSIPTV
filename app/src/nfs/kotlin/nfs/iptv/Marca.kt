@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.sp
 
 /** Cores do NFS IPTV. */
 object Marca {
+    const val nome = "NFS IPTV"
     val fundo = Color(0xFF0B0F17)
     val superficie = Color(0xFF151B27)
     val superficie2 = Color(0xFF1F2737)

@@ -136,7 +136,7 @@ fun TelaListas(onAbrir: (Lista) -> Unit) {
             ) {
                 Icon(Icons.Filled.LiveTv, null, tint = Destaque, modifier = Modifier.size(72.dp))
                 Spacer(Modifier.height(16.dp))
-                Text("Bem-vindo ao NFS IPTV", fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                Text("Bem-vindo ao ${Marca.nome}", fontSize = 22.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(8.dp))
                 Text(
                     "Adicione a lista do seu provedor para começar. Você pode entrar com o login Xtream Codes " +

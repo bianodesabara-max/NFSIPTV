@@ -1,0 +1,2581 @@
+﻿-- logger module started --
+mmdevice error: cannot get default device (error 0x80070490)
+mmdevice error: cannot get device identifier (error 0x80070490)
+mmdevice error: cannot get default device (error 0x80070490)
+mmdevice error: cannot get device identifier (error 0x80070490)
+adaptive: Changing stream format Unknown -> TS
+ts warning: discontinuity indicator (pid=258) 
+ts warning: discontinuity indicator (pid=257) 
+mpeg4audio: AAC channels: 2 samplerate: 22050
+faad warning: decoded zero sample
+mmdevice error: cannot get default device (error 0x80070490)
+mmdevice error: cannot get device identifier (error 0x80070490)
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: buffer deadlock prevented
+main error: Failed to set on top
+main error: Failed to set on top
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+adaptive: Ending demuxer stream. [needrestart]
+ts warning: discontinuity indicator (pid=258) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+ts warning: discontinuity indicator (pid=257) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: Failed to set on top
+mpeg4audio: AAC channels: 2 samplerate: 44100
+faad warning: decoded zero sample
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+ts warning: discontinuity indicator (pid=258) 
+ts warning: discontinuity indicator (pid=257) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+ts warning: discontinuity indicator (pid=258) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+ts warning: discontinuity indicator (pid=257) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+ts warning: discontinuity indicator (pid=258) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+ts warning: discontinuity indicator (pid=257) 
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+main error: module not functional
+main error: failed to creat

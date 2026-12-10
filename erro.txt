@@ -1,0 +1,1 @@
+tecla Key: Escape tipo=KeyDown awt=null

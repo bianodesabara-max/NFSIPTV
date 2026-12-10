@@ -417,14 +417,22 @@ fun TelaPlayer(rota: Rota.Player) {
 
     // Os controles somem 4 s depois do último movimento do mouse
     var agora by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    var ultimaPosicao by remember { mutableStateOf(androidx.compose.ui.geometry.Offset.Unspecified) }
     LaunchedEffect(Unit) { while (true) { delay(500); agora = System.currentTimeMillis() } }
-    val controles = agora - s.ultimoMovimento < 4_000 || s.erro != null || !s.tocando && !s.carregando
+    val controles = agora - s.ultimoMovimento < 3_000 || s.erro != null || (!s.tocando && !s.carregando && !s.aoVivo)
     val item = s.atual
     val quadro by s.superficie.quadro
 
     Box(
         Modifier.fillMaxSize().background(Color.Black)
-            .onPointerEvent(PointerEventType.Move) { s.mostrarControles() }
+            .onPointerEvent(PointerEventType.Move) { ev ->
+                val p = ev.changes.firstOrNull()?.position ?: return@onPointerEvent
+                val a = ultimaPosicao
+                if (a == androidx.compose.ui.geometry.Offset.Unspecified || (p - a).getDistance() > 8f) {
+                    ultimaPosicao = p
+                    s.mostrarControles()
+                }
+            }
             .pointerInput(Unit) {
                 detectTapGestures(
                     onDoubleTap = { Nav.telaCheia = !Nav.telaCheia },
@@ -602,6 +610,23 @@ private fun BarraControles(s: SessaoPlayer) {
                     }
                 }
             }
+            var menuAtalhos by remember { mutableStateOf(false) }
+            Box {
+                IconButton(onClick = { menuAtalhos = true }) { Icon(Icons.Filled.Keyboard, "Atalhos do teclado", tint = Color.White) }
+                DropdownMenu(menuAtalhos, onDismissRequest = { menuAtalhos = false }) {
+                    listOf(
+                        "Espaço" to "pausar",
+                        "F ou duplo clique" to "tela cheia",
+                        "Z" to "modo de tela",
+                        "M" to "sem som",
+                        "↑ ↓" to if (s.aoVivo) "trocar de canal" else "volume",
+                        "← →" to "voltar / avançar 10 s",
+                        "Esc" to "voltar",
+                    ).forEach { (t, o) ->
+                        DropdownMenuItem(text = { Text("$t  —  $o") }, onClick = { menuAtalhos = false })
+                    }
+                }
+            }
             TextButton(onClick = { s.trocarModo() }) {
                 Icon(Icons.Filled.AspectRatio, null, tint = Color.White); Spacer(Modifier.width(6.dp)); Text(s.modo.titulo, color = Color.White)
             }
@@ -609,10 +634,5 @@ private fun BarraControles(s: SessaoPlayer) {
                 Icon(if (Nav.telaCheia) Icons.Filled.FullscreenExit else Icons.Filled.Fullscreen, "Tela cheia", tint = Color.White)
             }
         }
-        Text(
-            "Espaço: pausar · F ou duplo clique: tela cheia · Z: modo de tela · M: sem som · " +
-                (if (s.aoVivo) "↑ ↓: trocar de canal" else "← →: 10 segundos · ↑ ↓: volume") + " · Esc: voltar",
-            color = TextoSuave, fontSize = 11.sp,
-        )
     }
 }

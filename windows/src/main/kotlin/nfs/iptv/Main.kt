@@ -97,7 +97,15 @@ fun main(args: Array<String>) {
             onPreviewKeyEvent = { e -> tratarTecla(e) },
         ) {
             window.minimumSize = java.awt.Dimension(900, 600)
-            TemaNFS { App() }
+            TemaNFS {
+                // Barra de rolagem clara e larga (a padrão é escura e some no fundo do programa)
+                CompositionLocalProvider(
+                    androidx.compose.foundation.LocalScrollbarStyle provides androidx.compose.foundation.ScrollbarStyle(
+                        minimalHeight = 48.dp, thickness = 10.dp, shape = RoundedCornerShape(5.dp), hoverDurationMillis = 250,
+                        unhoverColor = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.30f), hoverColor = Destaque,
+                    )
+                ) { App() }
+            }
         }
     }
 }

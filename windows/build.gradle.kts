@@ -28,7 +28,7 @@ compose.desktop {
         nativeDistributions {
             targetFormats(TargetFormat.Exe)
             packageName = "NFS IPTV"
-            packageVersion = "1.0.0"
+            packageVersion = "1.0.1"
             description = "NFS IPTV - reprodutor de listas IPTV"
             vendor = "NFS"
             includeAllModules = true

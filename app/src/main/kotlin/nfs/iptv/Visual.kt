@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.SubcomposeAsyncImage
 
-// As cores e o logotipo de cada app (NFS IPTV / WF IPTV) ficam em src/<app>/kotlin/nfs/iptv/Marca.kt
+// As cores e o logotipo de cada app (NES IPTV / WF IPTV) ficam em src/<app>/kotlin/nfs/iptv/Marca.kt
 val Fundo = Marca.fundo
 val Superficie = Marca.superficie
 val Superficie2 = Marca.superficie2

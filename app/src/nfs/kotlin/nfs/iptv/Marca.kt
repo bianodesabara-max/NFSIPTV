@@ -16,9 +16,9 @@ import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-/** Cores do NFS IPTV. */
+/** Cores do NES IPTV. */
 object Marca {
-    const val nome = "NFS IPTV"
+    const val nome = "NES IPTV"
     val fundo = Color(0xFF0B0F17)
     val superficie = Color(0xFF151B27)
     val superficie2 = Color(0xFF1F2737)
@@ -35,7 +35,7 @@ fun Logo(tamanho: TextUnit = 22.sp) {
         Row(
             Modifier.background(Marca.destaque, RoundedCornerShape(6.dp)).padding(horizontal = 8.dp, vertical = 2.dp)
         ) {
-            Text("NFS", color = Color.Black, fontWeight = FontWeight.Black, fontSize = tamanho)
+            Text("NES", color = Color.Black, fontWeight = FontWeight.Black, fontSize = tamanho)
         }
         Spacer(Modifier.width(6.dp))
         Text("IPTV", color = Color.White, fontWeight = FontWeight.Bold, fontSize = tamanho)

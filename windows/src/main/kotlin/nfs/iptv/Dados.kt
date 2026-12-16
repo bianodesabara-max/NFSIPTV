@@ -70,7 +70,7 @@ data class Episodio(val temporada: Int, val numero: Int, val titulo: String, val
 data class DetalheSerie(val capa: String, val sinopse: String, val episodios: List<Episodio>)
 
 // ---------------------------------------------------------------------------------------------
-// Armazenamento no computador (%APPDATA%\\NFS IPTV)
+// Armazenamento no computador (%APPDATA%\\NFS IPTV — nome antigo mantido para não perder as listas)
 // ---------------------------------------------------------------------------------------------
 
 object Dados {

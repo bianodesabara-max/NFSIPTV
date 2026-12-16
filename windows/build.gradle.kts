@@ -27,16 +27,16 @@ compose.desktop {
         jvmArgs += listOf("-Xmx1g", "-Dfile.encoding=UTF-8", "-Dsun.java2d.d3d=true")
         nativeDistributions {
             targetFormats(TargetFormat.Exe)
-            packageName = "NFS IPTV"
-            packageVersion = "1.0.1"
-            description = "NFS IPTV - reprodutor de listas IPTV"
-            vendor = "NFS"
+            packageName = "NES IPTV"
+            packageVersion = "1.0.2"
+            description = "NES IPTV - reprodutor de listas IPTV"
+            vendor = "NES"
             includeAllModules = true
             appResourcesRootDir.set(project.layout.projectDirectory.dir("recursos"))
             windows {
                 iconFile.set(project.file("icone.ico"))
                 upgradeUuid = "8d1f3a62-4b7e-4c55-9e2a-6f0b7c3d91a4"
-                menuGroup = "NFS IPTV"
+                menuGroup = "NES IPTV"
                 shortcut = true
                 menu = true
                 perUserInstall = true

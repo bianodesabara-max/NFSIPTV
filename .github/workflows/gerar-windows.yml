@@ -50,9 +50,9 @@ jobs:
         shell: pwsh
         run: |
           $exe = Get-ChildItem windows/build/compose/binaries/main/exe/*.exe | Select-Object -First 1
-          Copy-Item $exe.FullName "NFS-IPTV-Windows.exe"
+          Copy-Item $exe.FullName "NES-IPTV-Windows.exe"
       - uses: actions/upload-artifact@v7
         with:
-          name: NFS-IPTV-windows
-          path: NFS-IPTV-Windows.exe
+          name: NES-IPTV-windows
+          path: NES-IPTV-Windows.exe
           if-no-files-found: error

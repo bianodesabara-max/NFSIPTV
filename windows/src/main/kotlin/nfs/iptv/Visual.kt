@@ -73,7 +73,7 @@ fun Logo(tamanho: TextUnit = 22.sp) {
         Box(
             Modifier.background(Destaque, RoundedCornerShape(6.dp)).padding(horizontal = 8.dp, vertical = 2.dp)
         ) {
-            Text("NFS", color = Color.Black, fontWeight = FontWeight.Black, fontSize = tamanho)
+            Text("NES", color = Color.Black, fontWeight = FontWeight.Black, fontSize = tamanho)
         }
         Spacer(Modifier.width(6.dp))
         Text("IPTV", color = Color.White, fontWeight = FontWeight.Bold, fontSize = tamanho)

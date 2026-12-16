@@ -13,8 +13,8 @@ android {
         applicationId = "com.nfsiptv.app"
         minSdk = 24
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "1.0.2"
     }
 
     // Chave fixa: as próximas versões instalam por cima sem apagar as listas.
@@ -27,7 +27,7 @@ android {
         }
     }
 
-    // Dois apps com o mesmo código: NFS IPTV e WF IPTV (cores, nome e ícone em src/nfs e src/wf)
+    // Dois apps com o mesmo código: NES IPTV e WF IPTV (cores, nome e ícone em src/nfs e src/wf)
     flavorDimensions += "marca"
     productFlavors {
         create("nfs") {

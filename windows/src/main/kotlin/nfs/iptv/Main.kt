@@ -91,7 +91,7 @@ fun main(args: Array<String>) {
         Nav.janela = estado
         Window(
             onCloseRequest = { Motor.encerrar(); exitApplication() },
-            title = "NFS IPTV",
+            title = "NES IPTV",
             state = estado,
             icon = painterResource("icone.png"),
             onPreviewKeyEvent = { e -> tratarTecla(e) },
@@ -176,7 +176,7 @@ fun TelaListas(onAbrir: (Lista) -> Unit) {
             ) {
                 Icon(Icons.Filled.LiveTv, null, tint = Destaque, modifier = Modifier.size(80.dp))
                 Spacer(Modifier.height(16.dp))
-                Text("Bem-vindo ao NFS IPTV", fontSize = 24.sp, fontWeight = FontWeight.Bold)
+                Text("Bem-vindo ao NES IPTV", fontSize = 24.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(8.dp))
                 Text(
                     "Adicione a lista do seu provedor para começar. Você pode entrar com o login Xtream Codes " +
